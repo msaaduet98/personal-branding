@@ -44,7 +44,7 @@ cd personal-branding && python3 -m http.server 8080
 4. DNS at the domain registrar (after buying `muhammadsaad.live`):
    - Apex `@` → four **A** records: `185.199.108.153`, `185.199.109.153`,
      `185.199.110.153`, `185.199.111.153` (and/or the AAAA IPv6 equivalents).
-   - `www` → **CNAME** → `<github-username>.github.io`.
+   - `www` → **CNAME** → `msaaduet98.github.io`.
 5. In Pages, tick **Enforce HTTPS** once the cert provisions (can take a few minutes–hours).
 
 ## ⚠️ PLACEHOLDERS — fill these before going fully live
